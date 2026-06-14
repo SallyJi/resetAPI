@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Mood Checker</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+    <section class="hero">
+      <p class="eyebrow">Current Weather API</p>
+      <h1>Weather Mood Checker</h1>
+      <p class="intro">
+        Select a city and get the current weather, temperature, and a small mood-based suggestion.
+      </p>
+    </section>
+
+    <section class="search-panel">
+      <div class="input-group">
+        <label for="citySelect">Choose a city</label>
+
+        <select id="citySelect">
+          <option value="Toronto">Toronto</option>
+          <option value="Vancouver">Vancouver</option>
+          <option value="New York">New York</option>
+          <option value="London">London</option>
+        </select>
+      </div>
+
+      <button id="weatherButton">Check Weather</button>
+    </section>
+
+    <section id="weatherResult" class="weather-card">
+      <p class="placeholder-text">Your weather result will appear here.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
